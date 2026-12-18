@@ -1,0 +1,25 @@
+/* Bloque: search-bar */
+.search-bar {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  max-width: 640px;
+}
+
+.search-bar__input {
+  flex: 2;
+}
+
+.search-bar__select {
+  flex: 1;
+}
+
+.search-bar__clear {
+  flex-shrink: 0;
+}
+
+@media (max-width: 576px) {
+  .search-bar {
+    flex-direction: column;
+  }
+}

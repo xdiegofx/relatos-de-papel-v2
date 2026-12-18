@@ -1,0 +1,12 @@
+.checkout-page__title {
+  letter-spacing: -0.3px;
+}
+
+.checkout-page__items {
+  display: flex;
+  flex-direction: column;
+}
+
+.checkout-page__total {
+  font-size: 1.2rem;
+}

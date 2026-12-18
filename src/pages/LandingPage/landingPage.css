@@ -1,0 +1,32 @@
+/* Bloque: landing-page */
+.landing-page {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 16px;
+}
+
+.landing-page__bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(13, 110, 253, 0.12), transparent 45%),
+    radial-gradient(circle at 80% 30%, rgba(25, 135, 84, 0.10), transparent 40%),
+    radial-gradient(circle at 40% 80%, rgba(111, 66, 193, 0.10), transparent 45%);
+  pointer-events: none;
+}
+
+.landing-page__content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 760px;
+}
+
+.landing-page__hint {
+  margin-top: 16px;
+  font-size: 0.9rem;
+  color: #6c757d;
+}

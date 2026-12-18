@@ -1,0 +1,14 @@
+/* Bloque: home-page */
+.home-page__header {
+  gap: 12px;
+}
+
+.home-page__title {
+  letter-spacing: -0.3px;
+}
+
+.home-page__results {
+  color: #6c757d;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
