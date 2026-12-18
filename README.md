@@ -6,7 +6,7 @@ Actividad 1 de la asignatura Desarrollo Web Full Stack.
 Aplicación de página única (SPA) hecha con **React 19**, **React Router** y **Vite**.
 Los datos de los libros son de prueba (*mocks*) y no hay *back-end* ni inicio de sesión: la aplicación se usa de forma anónima.
 
-- **Despliegue:** _(pega aquí la URL de Vercel)_
+- **Despliegue:** https://relatos-de-papel-v2.vercel.app
 
 ## Cómo ejecutarlo en local
 
@@ -156,4 +156,4 @@ Además de pruebas manuales en el navegador, se ejecutaron `npm run lint` (sin e
 | 16 | Ruta desconocida (`/no-existe`) | Redirige a `/` | ✅ |
 | 17 | Ventana de móvil (390 px) | Botón del carrito visible y panel funcional | ✅ |
 | 18 | Consola del navegador durante las pruebas | Sin errores de la aplicación | ✅ |
-| 19 | Recargar `/home` en Vercel | Carga sin error 404 | _(comprobar tras desplegar)_ |
+| 19 | Recargar `/home` en Vercel | Carga sin error 404 | ✅ |
